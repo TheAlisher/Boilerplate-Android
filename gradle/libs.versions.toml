@@ -15,7 +15,7 @@ lifecycle = "2.11.0"
 navigation = "2.9.8"
 dagger = "2.61"
 retrofit = "3.0.0"
-okHttp = "5.4.0"
+okHttp = "5.5.1"
 room = "2.8.4"
 paging = "3.5.0"
 
