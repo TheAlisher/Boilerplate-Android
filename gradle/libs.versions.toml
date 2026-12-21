@@ -16,7 +16,7 @@ navigation = "2.10.2"
 dagger = "2.61"
 retrofit = "3.0.0"
 okHttp = "5.5.1"
-room = "2.8.4"
+room = "2.8.5"
 paging = "3.5.0"
 
 [libraries]
