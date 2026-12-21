@@ -17,7 +17,7 @@ dagger = "2.61"
 retrofit = "3.0.0"
 okHttp = "5.5.1"
 room = "2.8.5"
-paging = "3.5.0"
+paging = "3.5.3"
 
 [libraries]
 # Only for build-logic
