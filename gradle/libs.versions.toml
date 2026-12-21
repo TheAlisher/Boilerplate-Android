@@ -1,8 +1,8 @@
 [versions]
 agp = "9.5.3"
 kotlin = "2.5.0"
-kotlinx-serialization = "1.13.0"
 kotlinx-coroutines = "1.11.0"
+kotlinx-serialization = "1.13.0"
 ksp = "2.3.16"
 material = "1.14.0"
 constraintLayout = "2.2.2"
@@ -25,11 +25,11 @@ kotlin-gradlePlugin = { module = "org.jetbrains.kotlin:kotlin-gradle-plugin", ve
 android-gradlePlugin = { module = "com.android.tools.build:gradle", version.ref = "agp" }
 
 # Kotlin
-## Serialization
-kotlinx-serialization = { module = "org.jetbrains.kotlinx:kotlinx-serialization-json", version.ref = "kotlinx-serialization" }
 ## Coroutines
 kotlinx-coroutines-core = { module = "org.jetbrains.kotlinx:kotlinx-coroutines-core", version.ref = "kotlinx-coroutines" }
 kotlinx-coroutines-android = { module = "org.jetbrains.kotlinx:kotlinx-coroutines-android", version.ref = "kotlinx-coroutines" }
+## Serialization
+kotlinx-serialization = { module = "org.jetbrains.kotlinx:kotlinx-serialization-json", version.ref = "kotlinx-serialization" }
 
 # UIComponents
 android-material = { module = "com.google.android.material:material", version.ref = "material" }
