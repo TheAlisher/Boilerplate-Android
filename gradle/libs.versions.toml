@@ -10,7 +10,7 @@ vbpd = "2.0.4"
 core = "1.20.0"
 splashscreen = "1.2.0"
 activity = "1.13.1"
-fragment = "1.8.9"
+fragment = "1.9.2"
 lifecycle = "2.11.0"
 navigation = "2.9.8"
 dagger = "2.61"
@@ -44,7 +44,7 @@ androidx-core-splashscreen = { module = "androidx.core:core-splashscreen", versi
 androidx-activity = { module = "androidx.activity:activity", version.ref = "activity" }
 
 # Fragment
-androidx-fragment = { module = "androidx.fragment:fragment-ktx", version.ref = "fragment" }
+androidx-fragment = { module = "androidx.fragment:fragment", version.ref = "fragment" }
 
 # Lifecycle
 androidx-lifecycle-viewModel = { module = "androidx.lifecycle:lifecycle-viewmodel", version.ref = "lifecycle" }
