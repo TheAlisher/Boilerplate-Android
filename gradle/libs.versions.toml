@@ -1,23 +1,23 @@
 [versions]
-agp = "9.3.1"
-kotlin = "2.4.10"
-kotlinx-serialization = "1.11.0"
+agp = "9.5.3"
+kotlin = "2.5.0"
 kotlinx-coroutines = "1.11.0"
-ksp = "2.3.11"
+kotlinx-serialization = "1.13.0"
+ksp = "2.3.16"
 material = "1.14.0"
 constraintLayout = "2.2.2"
 vbpd = "2.0.4"
-core = "1.19.0"
+core = "1.20.0"
 splashscreen = "1.2.0"
-activity = "1.13.0"
-fragment = "1.8.9"
-lifecycle = "2.11.0"
-navigation = "2.9.8"
-dagger = "2.60.1"
+activity = "1.13.1"
+fragment = "1.9.2"
+lifecycle = "2.11.1"
+navigation = "2.10.2"
+dagger = "2.61"
 retrofit = "3.0.0"
-okHttp = "5.4.0"
-room = "2.8.4"
-paging = "3.5.0"
+okHttp = "5.5.1"
+room = "2.8.5"
+paging = "3.5.3"
 
 [libraries]
 # Only for build-logic
@@ -25,11 +25,11 @@ kotlin-gradlePlugin = { module = "org.jetbrains.kotlin:kotlin-gradle-plugin", ve
 android-gradlePlugin = { module = "com.android.tools.build:gradle", version.ref = "agp" }
 
 # Kotlin
-## Serialization
-kotlinx-serialization = { module = "org.jetbrains.kotlinx:kotlinx-serialization-json", version.ref = "kotlinx-serialization" }
 ## Coroutines
 kotlinx-coroutines-core = { module = "org.jetbrains.kotlinx:kotlinx-coroutines-core", version.ref = "kotlinx-coroutines" }
 kotlinx-coroutines-android = { module = "org.jetbrains.kotlinx:kotlinx-coroutines-android", version.ref = "kotlinx-coroutines" }
+## Serialization
+kotlinx-serialization = { module = "org.jetbrains.kotlinx:kotlinx-serialization-json", version.ref = "kotlinx-serialization" }
 
 # UIComponents
 android-material = { module = "com.google.android.material:material", version.ref = "material" }
@@ -44,7 +44,7 @@ androidx-core-splashscreen = { module = "androidx.core:core-splashscreen", versi
 androidx-activity = { module = "androidx.activity:activity", version.ref = "activity" }
 
 # Fragment
-androidx-fragment = { module = "androidx.fragment:fragment-ktx", version.ref = "fragment" }
+androidx-fragment = { module = "androidx.fragment:fragment", version.ref = "fragment" }
 
 # Lifecycle
 androidx-lifecycle-viewModel = { module = "androidx.lifecycle:lifecycle-viewmodel", version.ref = "lifecycle" }
